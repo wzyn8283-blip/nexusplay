@@ -1,0 +1,2 @@
+rootProject.name = "NexusPlayHub"
+include ':app'
