@@ -1,0 +1,2 @@
+# nexusplay
+Emulator for android 
